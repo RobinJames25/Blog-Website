@@ -1,0 +1,521 @@
+.page {
+    background-color: var(--background-page-color);
+    min-height: 100vh;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    justify-content: center;
+    overflow-x: hidden;
+    padding: 1.6rem;
+}
+
+.background {
+    content: url(../assets/images/pattern-light.svg);
+    position: absolute;
+    z-index: -1;
+}
+
+.background.before {
+    top: 22.7rem;
+    left: -21.2rem;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 0.6rem;
+    border-radius: 1rem;
+    border: 0.1rem solid var(--border-color);
+    background-color: var(--background-header-color);
+    margin: clamp(0rem, -0.382rem + 1.018vw, 0.4rem) auto clamp(3.2rem, 1.371rem + 2.381vw, 4.8rem);
+    max-width: 62rem;
+    width: 100%;
+    box-shadow: 0rem 0.6rem 1rem 0rem rgba(123, 123, 123, 3%);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.header__avatar-link {
+    margin-right: auto;
+}
+
+img, picture, video, canvas, svg {
+    display: block;
+    max-width: 100%;
+}
+
+.header__avatar {
+    width: 4rem;
+    border-radius: 1rem;
+}
+
+input, button, textarea, select {
+    font: inherit;
+}
+
+button {
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+#hamburger-button {
+    display: none;
+    margin-right: 0.6rem;
+    padding: 1rem;
+    border-radius: 1rem;
+}
+
+img, picture, video, canvas, svg {
+    display: block;
+    max-width: 100%;
+}
+
+ul {
+    padding: 0;
+}
+
+.intro__list {
+    display: flex;
+    gap: 1.2rem;
+}
+
+.header__list {
+    display: flex;
+    gap: 2.4rem;
+    margin-right: 2rem;
+}
+
+li {
+    list-style: none;
+}
+
+.header__item {
+    color: var(--text-title);
+    font-family: var(--text-8-family);
+    font-size: var(--text-8-size);
+    font-weight: var(--text-8-weight);
+    line-height: var(--text-8-height);
+    letter-spacing: var(--text-8-spacing);
+}
+
+.header__item-link.active {
+    text-decoration: underline var(--underline-color) 0.3rem;
+}
+
+.header__toggle {
+    padding: 1.167rem;
+    border-radius: 0.8rem;
+    border: 0.1rem solid var(--border-color);
+    background-color: var(--background-page-color);
+}
+
+img, picture, video, canvas, svg {
+    display: block;
+    max-width: 100%;
+}
+
+.intro {
+    max-width: 60rem;
+    margin-bottom: clamp(3.2rem, 1.371rem + 2.381vw, 4.8rem);
+    position: relative;
+}
+
+p, h1, h2, h3, h4, h5, h6 {
+    overflow-wrap: break-word;
+}
+
+.intro__title {
+    color: var(--text-title);
+    font-family: var(--text-2-family);
+    font-size: var(--text-2-size);
+    font-weight: var(--text-2-weight);
+    line-height: var(--text-2-height);
+    letter-spacing: var(--text-2-spacing);
+    margin-bottom: 2.4rem;
+    position: relative;
+    width: fit-content;
+    z-index: 1;
+}
+
+.intro__title::before {
+    content: "";
+    position: absolute;
+    bottom: 0.4rem;
+    left: 0rem;
+    height: 0.8rem;
+    width: 100%;
+    background-color: var(--underline-color);
+    z-index: -1;
+}
+
+.intro__text {
+    color: var(--text-body);
+    font-family: var(--text-7-family);
+    font-size: var(--text-7-size);
+    font-weight: var(--text-7-weight);
+    line-height: var(--text-7-height);
+    letter-spacing: var(--text-7-spacing);
+    margin-bottom: 2.4rem;
+}
+
+img, picture, video, canvas, svg {
+    display: block;
+    max-width: 100%;
+}
+
+/* --- UPDATED ICON SECTION (Intro) --- */
+
+/* 1. Style the Link Container (<a>) */
+.intro__item-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--background-btn-color);
+    border-radius: 1rem;
+    border: 0.1rem solid var(--border-color);
+    padding: 1.2rem;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+/* Optional Hover Effect */
+.intro__item-link:hover {
+    background-color: var(--background-btn-color-hover);
+    border-color: var(--border-color-hover);
+}
+
+/* 2. Style the Image (Icon) */
+.intro__social {
+    width: 2.4rem;
+    height: 2.4rem;
+    display: block;
+    /* Removed background/border/padding from here */
+}
+
+/* --- END UPDATED ICON SECTION --- */
+
+.intro::after {
+    content: "";
+    width: 100%;
+    height: 0.1rem;
+    background-color: var(--border-color);
+    position: absolute;
+    bottom: calc(-1 * clamp(3.2rem, 1.371rem + 2.381vw, 4.8rem));
+    left: 0rem;
+}
+
+.articles {
+    max-width: 60rem;
+    width: 100%;
+    margin-top: clamp(3.2rem, 1.371rem + 2.381vw, 4.8rem);
+}
+
+.articles__title {
+    color: var(--text-title);
+    font-family: var(--text-2-family);
+    font-size: var(--text-2-size);
+    font-weight: var(--text-2-weight);
+    line-height: var(--text-2-height);
+    letter-spacing: var(--text-2-spacing);
+    margin-bottom: 3.2rem;
+    position: relative;
+    width: fit-content;
+    z-index: 1;
+}
+
+.articles__title::before {
+    content: "";
+    position: absolute;
+    bottom: 0.8rem;
+    right: calc(-1rem + -4rem);
+    height: 0.3rem;
+    width: 4rem;
+    background-color: var(--underline-color);
+    z-index: -1;
+}
+
+.articles__latest {
+    display: flex;
+    flex-direction: column;
+    gap: 2.4rem;
+    margin-bottom: 3.2rem;
+}
+
+.articles__article-title {
+    color: var(--text-title);
+    font-family: var(--text-5-family);
+    font-size: var(--text-5-size);
+    font-weight: var(--text-5-weight);
+    line-height: var(--text-5-height);
+    letter-spacing: var(--text-5-spacing);
+    margin-bottom: 0.8rem;
+}
+
+.articles__article-date {
+    color: var(--text-body);
+    font-family: var(--text-8-family);
+    font-size: var(--text-8-size);
+    font-weight: var(--text-8-weight);
+    line-height: var(--text-8-height);
+    letter-spacing: var(--text-8-spacing);
+    font-style: var(--text-8-italic-style);
+}
+
+.articles__text {
+    color: var(--text-title);
+    font-family: var(--text-6-family);
+    font-size: var(--text-6-size);
+    font-weight: var(--text-6-weight);
+    line-height: var(--text-6-height);
+    letter-spacing: var(--text-6-spacing);
+    text-decoration: underline var(--underline-color) 0.3rem;
+}
+
+/* Style the article summary */
+.articles__article-summary {
+    /* 1. Fix the Color: Use the variable so it adapts to Dark Mode */
+    color: var(--text-body); 
+    
+    /* 2. Fix the Size: Increase it to match standard readable text */
+    font-family: var(--text-7-family); /* Uses your site's main font */
+    font-size: 1.6rem; 
+    line-height: 1.6; /* Adds breathing room between lines */
+    
+    /* 3. Spacing */
+    margin-top: 1rem;
+    margin-bottom: 2.4rem;
+    
+    /* 4. Optional: Clean up long text */
+    /* This limits the summary to 3 lines and adds "..." if it's too long */
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    
+    /* Opacity makes it look slightly distinct from the title */
+    opacity: 0.9;
+}
+
+.footer {
+    position: relative;
+    max-width: 60rem;
+    padding: 0 2rem;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    margin: calc(1.6rem + clamp(3.2rem, 1.371rem + 2.381vw, 4.8rem)) auto clamp(0rem, -0.563rem + 1.502vw, 1.6rem);
+}
+
+.footer::before {
+    content: "";
+    position: absolute;
+    bottom: calc(1.6rem + 2.1rem);
+    left: 50%;
+    transform: translateX(-50%);
+    height: 0.1rem;
+    width: calc(100% - 4rem);
+    background-color: var(--border-color);
+}
+
+.footer__text {
+    color: var(--text-body);
+    font-family: var(--text-8-family);
+    font-size: var(--text-8-size);
+    font-weight: var(--text-8-weight);
+    line-height: var(--text-8-height);
+    letter-spacing: var(--text-8-spacing);
+    margin-right: auto;
+}
+
+/* --- UPDATED ICON SECTION (Footer) --- */
+
+.footer__list {
+    display: flex;
+    gap: 1.6rem;
+}
+
+/* Link Container Style */
+.footer__item-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* Remove background/border here if you want footer icons plain, 
+       OR add them back if you want buttons in the footer too */
+}
+
+/* Image Style */
+.footer__social {
+    width: 2.4rem;
+    height: 2.4rem;
+    display: block;
+}
+
+/* --- END UPDATED ICON SECTION --- */
+
+img, picture, video, canvas, svg {
+    display: block;
+    max-width: 100%;
+}
+
+.attribution {
+    font-size: 1.1rem;
+    color: var(--text-body);
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: hsla(0, 0%, 100%, 40%);
+    padding: 1rem;
+    border-radius: 1rem;
+    z-index: 2;
+}
+
+.attribution__link {
+    color: var(--blue-500);
+}
+
+.background.after {
+    top: 0rem;
+    right: -21.1rem;
+}
+
+/* --- DARK MODE FIXES (Add at the end) --- */
+
+/* 1. Only invert the IMAGE (child), not the Container */
+body.dark-theme .intro__social, 
+body.dark-theme .footer__social,
+body.dark-theme .about__social {
+    filter: brightness(0) invert(1);
+}
+
+/* Blog Detail Page Specific Styles */
+
+.blog__article-subtitle {
+    color: var(--text-title);
+    font-family: var(--text-3-family);
+    font-size: var(--text-3-size);
+    font-weight: var(--text-3-weight);
+    line-height: var(--text-3-height);
+    margin-top: 3.2rem;
+    margin-bottom: 1.2rem;
+}
+
+.blog__info-box {
+    background-color: var(--background-btn-color); /* Light gray/dark gray depending on theme */
+    border-left: 0.4rem solid var(--blue-500);
+    padding: 1.6rem;
+    margin: 2.4rem 0;
+    border-radius: 0.4rem;
+    font-family: var(--text-7-family);
+    color: var(--text-body);
+    font-size: var(--text-7-size);
+}
+
+/* =========================================
+   ADMIN / CREATE POST STYLING
+   ========================================= */
+
+.create-post {
+    max-width: 72rem; /* Matches your other content widths */
+    width: 100%;
+    margin: 0 auto;
+    padding: 2rem 0;
+}
+
+.create-post__title {
+    color: var(--text-title);
+    font-family: var(--text-2-family);
+    font-size: 3.6rem;
+    font-weight: 800;
+    margin-bottom: 3.2rem;
+}
+
+.create-post__form {
+    display: flex;
+    flex-direction: column;
+    gap: 2.4rem;
+}
+
+.create-post__input {
+    background-color: var(--background-input-color);
+    padding: 1.4rem 1.6rem;
+    color: var(--text-input);
+    font-family: var(--text-7-family);
+    font-size: 1.6rem;
+    border-radius: 0.8rem;
+    border: 0.1rem solid var(--border-input-color);
+    width: 100%;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.create-post__input:focus {
+    border-color: var(--blue-500);
+}
+
+.create-post__btn {
+    align-self: flex-start;
+    padding: 1.4rem 3.2rem;
+    background-color: var(--blue-500);
+    color: #fff; /* Always white text on blue button */
+    font-family: var(--text-6-family);
+    font-size: 1.6rem;
+    font-weight: 700;
+    border-radius: 0.8rem;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.create-post__btn:hover {
+    background-color: var(--blue-700);
+    transform: translateY(-1px);
+}
+
+/* --- REACT QUILL OVERRIDES (For Dark Mode Support) --- */
+
+/* The Toolbar (Top part) */
+.ql-toolbar.ql-snow {
+    border-color: var(--border-input-color) !important;
+    background-color: var(--background-code-color);
+    border-top-left-radius: 0.8rem;
+    border-top-right-radius: 0.8rem;
+}
+
+/* The Content Area (Bottom part) */
+.ql-container.ql-snow {
+    border-color: var(--border-input-color) !important;
+    background-color: var(--background-input-color);
+    color: var(--text-body);
+    font-family: var(--text-7-family);
+    font-size: 1.6rem;
+    border-bottom-left-radius: 0.8rem;
+    border-bottom-right-radius: 0.8rem;
+    min-height: 30rem; /* Ensures a good writing height */
+}
+
+/* Editor Placeholder Text Color */
+.ql-editor.ql-blank::before {
+    color: var(--text-placeholder) !important;
+    font-style: italic;
+}
+
+/* SVG Icons in Toolbar (Fix for Dark Mode) */
+body.dark-theme .ql-stroke {
+    stroke: var(--text-body) !important;
+}
+body.dark-theme .ql-fill {
+    fill: var(--text-body) !important;
+}
+body.dark-theme .ql-picker {
+    color: var(--text-body) !important;
+}
+
+/* Add to src/assets/css/Homepage.css */
+
